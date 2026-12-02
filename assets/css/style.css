@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+body>div {
+    margin: auto;
+}
+
+.btn {
+    min-width: 120px;
+    display: inline-block;
+    background-color: transparent;
+    border: none;
+    color: #fff;
+    padding: 12px 48px;
+    border-radius: 18px;
+    transition: opacity .2s ease;
+}
+
+.btn:hover {
+    cursor: pointer;
+    opacity: .8;
+}
+
+.btn+.btn {
+    margin-left: 16px;
+}
+
+.btn--success {
+    background-color: #71be34;
+}
+
+.btn--warn {
+    background-color: #ffb702;
+}
+
+.btn--danger {
+    background-color: #ff623d;
+}
+
+.btn--disabled {
+    opacity: .5 !important;
+}
+
+.btn--disabled:hover {
+    cursor: default;
+}
+
+.btn--size-l {
+    padding: 16px 56px;
+}
+
+.btn--size-s {
+    padding: 8px 40px;
+}
